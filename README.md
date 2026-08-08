@@ -34,6 +34,7 @@ In this repository, I document my daily progress by solving **25 Python practice
 - ✅ Basic Debugging & Code Optimization
 - ✅ File Handling
 - ✅ Object Oriented Programming (OOP) (Classes,Objects,Attributes,Methods,self Keyword,Constructor (__init__))
+- ✅ Inheritance (Multilevel Inheritance, Method Overriding, super(), Polymorphism, Encapsulation, Setter (@property.setter), Operator Overloading (__add__), self vs cls, @staticmethod, @classmethod, @property
 
 ## 🎯 Goals
 
@@ -46,7 +47,7 @@ In this repository, I document my daily progress by solving **25 Python practice
 ## 📈 Progress
 
 ✔️ Daily coding practice  
-✔️ 425+ Python practice problems solved  
+✔️ 450+ Python practice problems solved  
 ✔️ Consistently improving logic-building and debugging skills
 
 ---
