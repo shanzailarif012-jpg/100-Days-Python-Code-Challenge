@@ -1,0 +1,11 @@
+========== STUDENT REPORT ==========
+Name: Yahya
+Roll Number: R-1
+Marks: [76, 65, 34, 56, 49]
+Total: 280
+Average: 56.0
+Highest: 76
+Lowest: 34
+Grade: D
+Result: PASS
+==================================
