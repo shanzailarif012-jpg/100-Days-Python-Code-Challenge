@@ -35,7 +35,7 @@ In this repository, I document my daily progress by solving **25 Python practice
 - ✅ File Handling
 - ✅ Object Oriented Programming (OOP) (Classes,Objects,Attributes,Methods,self Keyword,Constructor (__init__))
 - ✅ Inheritance (Multilevel Inheritance, Method Overriding, super(), Polymorphism, Encapsulation, Setter (@property.setter), Operator Overloading (__add__), self vs cls, @staticmethod, @classmethod, @property
-
+- ✅ Advanced Python Features (Walrus Operator, Type Hints, Match-Case, Exception Handling, Raising Exceptions, Try-Else, Try-Finally, Main Function, Global Variables, Enumerate, List Comprehensions, Modules)
 ## 🎯 Goals
 
 - Solve 25 Python problems daily
@@ -47,7 +47,7 @@ In this repository, I document my daily progress by solving **25 Python practice
 ## 📈 Progress
 
 ✔️ Daily coding practice  
-✔️ 475+ Python practice problems solved  
+✔️ 500+ Python practice problems solved  
 ✔️ Consistently improving logic-building and debugging skills
 
 ---
