@@ -47,7 +47,7 @@ In this repository, I document my daily progress by solving **25 Python practice
 ## 📈 Progress
 
 ✔️ Daily coding practice  
-✔️ 500+ Python practice problems solved  
+✔️ 525+ Python practice problems solved  
 ✔️ Consistently improving logic-building and debugging skills
 
 ---
