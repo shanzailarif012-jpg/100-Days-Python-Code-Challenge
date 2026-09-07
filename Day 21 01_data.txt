@@ -1,0 +1,6 @@
+Name: Dev.Shanzail
+Role: Backend AI Engineer (Learning)
+Challenge: 100 Days of Code - Python
+Day: 21
+Favorite Topics: OOP, Recursion, Exception Handling
+Status: Consistently Practicing Every Day!
