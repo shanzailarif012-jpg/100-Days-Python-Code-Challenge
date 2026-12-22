@@ -1,5 +1,5 @@
                         #  100 Days Python Challange 
-                        # Day Twenty Two (22) Python 25 Questions 
+                        # Day Twenty Two (22) Python 10 Questions 
 print("\t\t\t\t\tDev.Shanzail Backend Developer") # Name And Role
 
 # Q1 Apna name (str), age (int), height (float) aur is_student (bool) variables banao. Sab ki values aur un ki type() print karo.
