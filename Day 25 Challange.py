@@ -9,11 +9,11 @@ print("\t\t\t\t\tDev.Shanzail Backend Developer") # Name And Role
 # 1 2 3 4
 # 1 2 3 4 5
 
-'''rows = int(input("Enter Rows Number: "))
+rows = int(input("Enter Rows Number: "))
 for r in range(1, rows+ 1):
     for j in range(1, r + 1):
         print(j , end=" ")
-    print()'''
+    print()
 
 
 
@@ -24,7 +24,7 @@ for r in range(1, rows+ 1):
 #    ***
 #     *
 
-'''user_rows = int(input("Enter Rows: "))
+user_rows = int(input("Enter Rows: "))
 
 for r in range(user_rows, 0, -1):
     for j in range(user_rows - r):
@@ -33,7 +33,7 @@ for r in range(user_rows, 0, -1):
     for k in range(2 * r - 1):
         print("*", end="")
 
-    print()'''
+    print()
 
 
 
@@ -43,7 +43,7 @@ for r in range(user_rows, 0, -1):
 # Beech ka character (agar length odd ho), warna beech ke 2 characters
 
 
-'''user_name = input("Enter your FullName: ")
+user_name = input("Enter your FullName: ")
 
 evenindex = user_name[::2]
 oddindex = user_name[1::2]
@@ -56,7 +56,7 @@ mid_index = len(user_name) // 2
 if len(user_name) % 2 == 1:
     print(user_name[mid_index])
 else:
-    print(user_name[mid_index -1 : mid_index + 1])'''
+    print(user_name[mid_index -1 : mid_index + 1])
 
 
 
@@ -66,7 +66,7 @@ else:
 # Check karo ke sentence "Python" se shuru hota hai ya nahi: True/False
 # Kisi bhi ek letter (user se lo) ki sentence mein ginti (case ignore karo)
 
-'''sentense = input("Enter Sentense: ")
+sentense = input("Enter Sentense: ")
 
 cleaned = sentense.strip() 
 replaced = cleaned.replace("a" , "@")
@@ -76,7 +76,7 @@ print(replaced)
 print(starts_python)
 letter = input("Enter Letter to Count: ")
 count = cleaned.lower().count(letter.lower())
-print(count)'''
+print(count)
 
 
 # Q5 (String Manipulation): User se ek sentence lo aur us ke words ka order ulta karke print karo. Example: I love Python → Python love I.
