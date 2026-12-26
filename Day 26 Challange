@@ -1,0 +1,126 @@
+                            #  100 Days Python Challange 
+                        # Day Twenty Six (26) Python 5 Questions 
+print("\t\t\t\t\tDev.Shanzail Backend Developer") # Name And Role
+
+# Q1 (Lists): User se 5 numbers lo (loop se). Phir:
+# Sab se bada dusra number (second largest) print karo
+# List ko descending order mein print karo
+# Check karo ke list mein 10 hai ya nahi: 10 found / 10 not found
+
+numbers = [] 
+for i in range(1,6):
+    user = int(input("Enter Number: "))
+    numbers.append(user)
+
+# Second Largest Number (safe guard)
+unique_num = set(numbers)
+if len(unique_num) >= 2:
+    desc_order = sorted(unique_num, reverse=True)
+    print(f"Second largest: {desc_order[1]}")
+else:
+    print("Second largest not possible (all numbers are equal)")
+
+# Descending Order 
+numbers.sort(reverse=True)
+print(f"List in Descending Order {numbers}")
+
+# Check Num in list
+
+if 10 in numbers:
+    print(f"10 Found")
+else:
+    print(f"Sorry 10 is not in list")
+
+
+
+# Q2 (Lists + Loops): Ek list banao ["apple", "kiwi", "banana", "fig", "mango"]. Print karo:
+# Wo fruits jin ke naam mein 4 se zyada letters hain (nayi list mein)
+# Sab fruits uppercase mein (list comprehension ya loop se)
+# Sab se lamba fruit ka naam
+
+fruits = ["apple", "kiwi", "banana", "fig", "mango"]
+new_fruits = []
+
+# Fruit > 4 Append in new_fruits list
+for fruit in fruits:
+    if len(fruit) > 4:
+        new_fruits.append(fruit)
+
+ # Upper Case
+upper_fruit = ([fruit.upper() for fruit in fruits])
+
+# longest fruit names
+longest_fruit = (max(fruits, key=len))
+
+print("More Than 4 Characters" , new_fruits)
+print("UpperCase" , upper_fruit)
+print("Longest Fruit " , longest_fruit)
+
+
+
+
+
+
+
+# Q3 (Tuples): Ek tuple banao (5, 12, 8, 12, 3, 12, 9). Print karo:
+# 12 kitni baar aaya (count())
+# 8 ka index (index())
+# Tuple ko list mein convert karo, sab se bada number hata do, wapas tuple banao aur print karo
+
+numbers = (5, 12, 8, 12, 3, 12, 9)
+
+count_num = numbers.count(12)
+index_num = numbers.index(8)
+
+temp_list = list(numbers)          # tuple -> list
+largest = max(temp_list)           
+
+# Saare 12 hatane ke liye:
+cleaned = [n for n in temp_list if n != largest]
+result_tuple = tuple(cleaned)      
+
+print(numbers)
+
+print("Number Count 12 is: ", count_num)
+print("Index of 8 is: ", index_num)
+print("Again Tuple Convert Numbers are: ", result_tuple )
+
+
+
+
+# Q4 (Dictionaries): User se ek sentence lo aur dictionary se har word ki frequency print karo. Example: to be or not to be → to: 2, be: 2, or: 1, not: 1 (har ek apni line mein).
+
+user_sentence = input("Enter Sentence: ")
+
+words = user_sentence.lower().split()
+freq = {}
+
+for word in words:
+    freq[word] = freq.get(word, 0) + 1
+
+for word,count in freq.items():
+    print(f"{word}: {count}")
+
+
+
+
+# Q-5 (Sets + Mix Challenge): User se ek sentence lo aur sets ki madad se batao:
+# Sentence mein unique words kitne hain
+# Sentence ke unique characters (spaces ke baghair) alphabetical order mein
+# Output: Unique words: <n> aur Unique characters: <list>
+
+sentence = input("Enter Sentence: ").lower()
+
+words = sentence.split()
+unique_words = set(words)
+count = len(unique_words)
+
+remove_space = sentence.replace(" ", "")
+unique_chars = sorted(set(remove_space))
+
+print("Unique Words: ", unique_words)
+print("Unique Characters List: ", remove_space)
+
+
+
+# Day 26: Overall Rate : 8.5 / 10
